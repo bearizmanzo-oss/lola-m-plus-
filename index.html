@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lola M+ | Conectando al mundo</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f5fa;color:#20243a}
+header{background:#171b38;color:white;padding:22px 18px;text-align:center}
+.logo{font-size:34px;font-weight:bold;color:#ffcf70}
+header p{margin:8px 0 0;color:#e1e4f5}
+nav{background:white;padding:14px;text-align:center;box-shadow:0 2px 8px #ddd}
+nav a{color:#30365d;text-decoration:none;margin:0 10px;font-weight:bold}
+main{max-width:850px;margin:30px auto;padding:15px}
+.hero{background:linear-gradient(135deg,#252b59,#7654a9);color:white;padding:45px 25px;border-radius:18px;text-align:center}
+.hero h1{font-size:32px;margin:0 0 15px}
+.hero p{line-height:1.7}
+.section{background:white;margin-top:22px;padding:23px;border-radius:15px;box-shadow:0 3px 12px #e3e3ed}
+.section h2{color:#343967}
+.item{padding:14px 0;border-bottom:1px solid #eee}
+.item:last-child{border:0}
+footer{text-align:center;padding:25px;color:#777}
+button{background:#f3c66c;color:#24213c;border:0;padding:12px 22px;border-radius:25px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">LOLA M+</div>
+<p>Conectando personas, culturas y al mundo.</p>
+</header>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#comunidad">Comunidad</a>
+<a href="#descubre">Descubre</a>
+</nav>
+<main>
+<section class="hero" id="inicio">
+<h1>¡Bienvenido a Lola M+!</h1>
+<p>Un espacio para conectar con personas, compartir experiencias, descubrir culturas y conocer el mundo.</p>
+<button onclick="document.getElementById('comunidad').scrollIntoView({behavior:'smooth'})">Explorar comunidad</button>
+</section>
+<section class="section" id="comunidad">
+<h2>🌍 Nuestra comunidad</h2>
+<p>Un mundo de personas, ideas, historias y nuevas conexiones.</p>
+<div class="item">💬 Comparte tus pensamientos y experiencias.</div>
+<div class="item">📸 Comparte tus fotografías y momentos.</div>
+<div class="item">🤝 Conecta con personas de diferentes lugares.</div>
+</section>
+<section class="section" id="descubre">
+<h2>✨ Descubre el mundo</h2>
+<p>Cultura, turismo, información y entretenimiento en un mismo lugar.</p>
+</section>
+</main>
+<footer>© 2026 Lola M+ · Un mundo conectado</footer>
+</body>
+</html>
